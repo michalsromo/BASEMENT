@@ -3,29 +3,25 @@ html {
 }
 
 body {
-    margin: 0;
-    background: #121212;
+    background-color: #121212;
     color: white;
     font-family: Arial, sans-serif;
 }
 
 .hlavicka {
     position: absolute;
-    top: 0;
-    left: 0;
-    z-index: 10;
+    z-index: 2;
     width: 100%;
     height: 72px;
     box-sizing: border-box;
     padding: 0 32px;
-    background: black;
+    background-color: black;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
 .logo {
-    color: white;
     font-size: 24px;
     font-weight: bold;
     letter-spacing: 3px;
@@ -52,12 +48,14 @@ nav a:hover {
 .hero {
     position: relative;
     height: 600px;
-    box-sizing: border-box;
     padding-top: 72px;
+    box-sizing: border-box;
+
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
+
     text-align: center;
     overflow: hidden;
 }
@@ -70,22 +68,12 @@ nav a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
-}
-
-.hero::before {
-    content: "";
-    position: absolute;
-    top: 72px;
-    left: 0;
-    z-index: 1;
-    width: 100%;
-    height: calc(100% - 72px);
-    background: black;
+    filter: brightness(65%);
 }
 
 .hero h1 {
     position: relative;
-    z-index: 2;
+    z-index: 1;
     margin: 0 20px 28px;
     font-size: 44px;
     letter-spacing: 2px;
@@ -94,11 +82,11 @@ nav a:hover {
 
 .btn-rezervacia {
     position: relative;
-    z-index: 2;
+    z-index: 1;
     padding: 14px 32px;
     border: 1px solid #ff5555;
     border-radius: 4px;
-    background: #df0000;
+    background-color: #df0000;
     color: white;
     font-size: 14px;
     font-weight: bold;
@@ -106,12 +94,12 @@ nav a:hover {
 }
 
 .btn-rezervacia:hover {
-    background: #a80000;
+    background-color: #93809b;
 }
 
 .akcie-sekcia {
     padding: 48px 9% 55px;
-    background: #1a2434;
+    background-color: #1a2434;
 }
 
 .akcie-hlavicka {
@@ -123,7 +111,6 @@ nav a:hover {
 }
 
 .akcie-hlavicka h2 {
-    margin: 0;
     font-size: 28px;
     letter-spacing: 2px;
 }
@@ -132,7 +119,7 @@ nav a:hover {
     max-width: 1200px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(3, 1fr);
     gap: 28px;
 }
 
@@ -141,7 +128,7 @@ nav a:hover {
     height: 488px;
     padding: 28px;
     box-sizing: border-box;
-    background: black;
+    background-color: black;
     border-radius: 4px;
     overflow: hidden;
 }
@@ -154,24 +141,16 @@ nav a:hover {
     width: 100%;
     height: 100%;
     object-fit: cover;
-}
-
-.karta-akcia::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: 1;
-    background: black;
+    filter: brightness(65%);
 }
 
 .datum-box {
     position: relative;
-    z-index: 2;
+    z-index: 1;
 }
 
 .datum-box .datum,
 .datum-box .den {
-    margin: 0;
     font-size: 20px;
     line-height: 1.1;
     font-weight: bold;
@@ -179,6 +158,55 @@ nav a:hover {
 
 .datum-box .den {
     margin-top: 4px;
+}
+
+.napoje-sekcia {
+    padding: 48px 9% 55px;
+    background-color: #121212;
+}
+
+.napoje-hlavicka {
+    max-width: 1200px;
+    margin: 0 auto 28px;
+    text-align: center;
+}
+
+.napoje-hlavicka h2 {
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.napoje-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.napoj-kategoria {
+    padding: 18px;
+    background-color: #1a2434;
+    border: 1px solid #39465b;
+    border-radius: 4px;
+}
+
+.napoj-kategoria h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+}
+
+.napoj-kategoria p {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.napoj-info {
+    color: #8fd3ff;
+    white-space: nowrap;
 }
 
 @media (max-width: 900px) {
@@ -210,12 +238,19 @@ nav a:hover {
     }
 
     .akcie-sekcia {
-        padding-right: 20px;
-        padding-left: 20px;
+        padding: 48px 20px 55px;
     }
 
     .akcie-grid {
-        grid-template-columns: 1fr;
         max-width: 488px;
+        grid-template-columns: 1fr;
+    }
+
+    .napoje-sekcia {
+        padding: 48px 20px 55px;
+    }
+
+    .napoje-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
