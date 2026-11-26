@@ -1,16 +1,27 @@
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
-    background-color: #121212;
+    background: #121212;
     color: white;
     font-family: Arial, sans-serif;
 }
 
 .hlavicka {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 72px;
+    box-sizing: border-box;
+    padding: 0 32px;
+    background: black;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 20px;
-    background-color: black;
+    justify-content: space-between;
 }
 
 .logo {
@@ -18,162 +29,193 @@ body {
     font-size: 24px;
     font-weight: bold;
     letter-spacing: 3px;
-    text-decoration: none;
-}
-
-nav a {
-    color: white;
-    font-weight: bold;
-    text-decoration: none;
 }
 
 nav {
     display: flex;
-    justify-content: flex-end;
     align-items: center;
-    gap: 18px;
 }
 
-.hero {
-    text-align: center;
-    background-color: #220000;
-}
-
-.hero-obrazok {
-    width: 100%;
-    height: 400px;
-    object-fit: cover;
-    object-position: center 58%;
-}
-
-.hero-obsah {
-    padding: 20px;
-}
-
-.hero h1 {
-    font-size: 36px;
-}
-
-.hero p {
-    font-size: 18px;
-}
-
-.akcie {
-    padding: 70px 7%;
-    background:
-        linear-gradient(rgba(20, 31, 53, 0.78), rgba(12, 18, 31, 0.94)),
-        #111827;
-}
-
-.akcie h2 {
-    max-width: 1380px;
-    margin: 0 auto 36px;
-    padding-bottom: 18px;
-    border-bottom: 1px solid #3a4a64;
-    text-align: center;
-    font-size: 30px;
-    letter-spacing: 4px;
-}
-
-.akcie-mriezka {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 28px;
-    max-width: 1380px;
-    margin: 0 auto;
-}
-
-.akcia-karta {
-    min-height: 430px;
-    overflow: hidden;
-    position: relative;
-    border-radius: 8px;
-    background: #0a0a0a;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
-}
-
-.akcia-obrazok,
-.akcia-obrazok img {
-    width: 100%;
-    height: 100%;
-}
-
-.akcia-obrazok {
-    position: absolute;
-    inset: 0;
-}
-
-.akcia-obrazok::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.82));
-}
-
-.akcia-obrazok img {
-    display: block;
-    object-fit: cover;
-}
-
-.akcia-info {
-    position: absolute;
-    z-index: 1;
-    inset: auto 22px 24px;
-    text-align: center;
-}
-
-.akcia-datum {
-    position: absolute;
-    bottom: 330px;
-    left: 0;
-    margin: 0;
-    font-size: 20px;
+nav a {
+    margin-left: 22px;
+    color: white;
+    font-size: 13px;
     font-weight: bold;
-}
-
-.akcia-datum span {
-    display: block;
-    margin-top: 3px;
-}
-
-.akcia-info h3 {
-    margin: 0 0 8px;
-    font-size: 38px;
-    letter-spacing: 2px;
-}
-
-.akcia-info p:last-child {
-    margin: 0;
-    font-weight: bold;
+    text-decoration: none;
     text-transform: uppercase;
 }
 
-.akcia-modra h3,
-.akcia-modra .akcia-datum {
-    color: #ffffff;
+nav a:hover {
+    color: red;
 }
 
-.akcia-biela {
-    background: #d7e3ea;
-    color: #102638;
+.hero {
+    position: relative;
+    height: 600px;
+    box-sizing: border-box;
+    padding-top: 72px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
 }
 
-.akcia-biela .akcia-obrazok::after {
-    background: linear-gradient(180deg, rgba(220, 237, 244, 0.2), rgba(220, 237, 244, 0.86));
+.hero-obrazok {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
-.akcia-cervena h3 {
-    color: #ffb5a7;
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 72px;
+    left: 0;
+    z-index: 1;
+    width: 100%;
+    height: calc(100% - 72px);
+    background: black;
+}
+
+.hero h1 {
+    position: relative;
+    z-index: 2;
+    margin: 0 20px 28px;
+    font-size: 44px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.btn-rezervacia {
+    position: relative;
+    z-index: 2;
+    padding: 14px 32px;
+    border: 1px solid #ff5555;
+    border-radius: 4px;
+    background: #df0000;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-rezervacia:hover {
+    background: #a80000;
+}
+
+.akcie-sekcia {
+    padding: 48px 9% 55px;
+    background: #1a2434;
+}
+
+.akcie-hlavicka {
+    max-width: 1200px;
+    margin: 0 auto 36px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #687386;
+    text-align: center;
+}
+
+.akcie-hlavicka h2 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.akcie-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.karta-akcia {
+    position: relative;
+    height: 488px;
+    padding: 28px;
+    box-sizing: border-box;
+    background: black;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.karta-obrazok {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.karta-akcia::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: black;
+}
+
+.datum-box {
+    position: relative;
+    z-index: 2;
+}
+
+.datum-box .datum,
+.datum-box .den {
+    margin: 0;
+    font-size: 20px;
+    line-height: 1.1;
+    font-weight: bold;
+}
+
+.datum-box .den {
+    margin-top: 4px;
 }
 
 @media (max-width: 900px) {
-    .akcie-mriezka {
-        grid-template-columns: 1fr;
+    .hlavicka {
+        height: auto;
+        min-height: 72px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px 20px;
     }
 
-    .akcia-karta {
-        max-width: 480px;
+    nav {
         width: 100%;
-        margin: 0 auto;
+        overflow-x: auto;
+    }
+
+    nav a {
+        margin: 0 14px 0 0;
+        white-space: nowrap;
+    }
+
+    .hero {
+        height: 520px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .akcie-sekcia {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .akcie-grid {
+        grid-template-columns: 1fr;
+        max-width: 488px;
     }
 }
