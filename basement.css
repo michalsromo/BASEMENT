@@ -27,6 +27,13 @@ nav a {
     text-decoration: none;
 }
 
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 18px;
+}
+
 .hero {
     text-align: center;
     background-color: #220000;
@@ -36,6 +43,7 @@ nav a {
     width: 100%;
     height: 400px;
     object-fit: cover;
+    object-position: center 58%;
 }
 
 .hero-obsah {
@@ -48,4 +56,124 @@ nav a {
 
 .hero p {
     font-size: 18px;
+}
+
+.akcie {
+    padding: 70px 7%;
+    background:
+        linear-gradient(rgba(20, 31, 53, 0.78), rgba(12, 18, 31, 0.94)),
+        #111827;
+}
+
+.akcie h2 {
+    max-width: 1380px;
+    margin: 0 auto 36px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #3a4a64;
+    text-align: center;
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+.akcie-mriezka {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    max-width: 1380px;
+    margin: 0 auto;
+}
+
+.akcia-karta {
+    min-height: 430px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 8px;
+    background: #0a0a0a;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+}
+
+.akcia-obrazok,
+.akcia-obrazok img {
+    width: 100%;
+    height: 100%;
+}
+
+.akcia-obrazok {
+    position: absolute;
+    inset: 0;
+}
+
+.akcia-obrazok::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.15), rgba(0, 0, 0, 0.82));
+}
+
+.akcia-obrazok img {
+    display: block;
+    object-fit: cover;
+}
+
+.akcia-info {
+    position: absolute;
+    z-index: 1;
+    inset: auto 22px 24px;
+    text-align: center;
+}
+
+.akcia-datum {
+    position: absolute;
+    bottom: 330px;
+    left: 0;
+    margin: 0;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.akcia-datum span {
+    display: block;
+    margin-top: 3px;
+}
+
+.akcia-info h3 {
+    margin: 0 0 8px;
+    font-size: 38px;
+    letter-spacing: 2px;
+}
+
+.akcia-info p:last-child {
+    margin: 0;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.akcia-modra h3,
+.akcia-modra .akcia-datum {
+    color: #ffffff;
+}
+
+.akcia-biela {
+    background: #d7e3ea;
+    color: #102638;
+}
+
+.akcia-biela .akcia-obrazok::after {
+    background: linear-gradient(180deg, rgba(220, 237, 244, 0.2), rgba(220, 237, 244, 0.86));
+}
+
+.akcia-cervena h3 {
+    color: #ffb5a7;
+}
+
+@media (max-width: 900px) {
+    .akcie-mriezka {
+        grid-template-columns: 1fr;
+    }
+
+    .akcia-karta {
+        max-width: 480px;
+        width: 100%;
+        margin: 0 auto;
+    }
 }
