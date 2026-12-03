@@ -22,9 +22,11 @@ body {
 }
 
 .logo {
-    font-size: 24px;
+    color: #32C6B5;
+    font-size: 30px;
     font-weight: bold;
-    letter-spacing: 3px;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(50, 198, 181, 0.45);
 }
 
 nav {
@@ -42,7 +44,7 @@ nav a {
 }
 
 nav a:hover {
-    color: red;
+    color: #32C6B5;
 }
 
 .hero {
@@ -84,43 +86,72 @@ nav a:hover {
     position: relative;
     z-index: 1;
     padding: 14px 32px;
-    border: 1px solid #ff5555;
+    border: 1px solid #32C6B5;
     border-radius: 4px;
-    background-color: #df0000;
-    color: white;
+    background-color: #32C6B5;
+    color: #121212;
     font-size: 14px;
     font-weight: bold;
     cursor: pointer;
 }
 
 .btn-rezervacia:hover {
-    background-color: #93809b;
+    background-color: #28A99B;
 }
 
-.akcie-sekcia {
+.akcie-sekcia,
+.napoje-sekcia,
+.fotky-sekcia,
+.dj-sekcia {
     padding: 48px 9% 55px;
-    background-color: #1a2434;
+}
+
+.akcie-sekcia,
+.fotky-sekcia {
+    background-color: #1A2434;
+}
+
+.napoje-sekcia {
+    background-color: #121212;
 }
 
 .akcie-hlavicka {
     max-width: 1200px;
     margin: 0 auto 36px;
     padding-bottom: 20px;
-    border-bottom: 1px solid #687386;
+    border-bottom: 1px solid #2D6263;
     text-align: center;
 }
 
-.akcie-hlavicka h2 {
-    font-size: 28px;
+.akcie-hlavicka h2,
+.napoje-hlavicka h2,
+.fotky-hlavicka h2,
+.dj-hlavicka h2 {
+    color: #32C6B5;
+    font-size: 32px;
+    font-weight: bold;
     letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
 }
 
-.akcie-grid {
+.akcie-grid,
+.napoje-grid,
+.fotky-grid,
+.dj-grid {
     max-width: 1200px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.akcie-grid {
     gap: 28px;
+}
+
+.napoje-grid,
+.fotky-grid,
+.dj-grid {
+    gap: 18px;
 }
 
 .karta-akcia {
@@ -149,45 +180,27 @@ nav a:hover {
     z-index: 1;
 }
 
-.datum-box .datum,
-.datum-box .den {
+.datum-box p {
     font-size: 20px;
     line-height: 1.1;
     font-weight: bold;
 }
 
-.datum-box .den {
+.den {
     margin-top: 4px;
 }
 
-.napoje-sekcia {
-    padding: 48px 9% 55px;
-    background-color: #121212;
-}
-
-.napoje-hlavicka {
+.napoje-hlavicka,
+.fotky-hlavicka,
+.dj-hlavicka {
     max-width: 1200px;
     margin: 0 auto 28px;
     text-align: center;
 }
 
-.napoje-hlavicka h2 {
-    font-size: 28px;
-    letter-spacing: 2px;
-}
-
-.napoje-grid {
-    max-width: 1200px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-}
-
 .napoj-kategoria {
     padding: 18px;
-    background-color: #1a2434;
-    border: 1px solid #39465b;
+    background-color: #1A2434;
     border-radius: 4px;
 }
 
@@ -205,8 +218,66 @@ nav a:hover {
 }
 
 .napoj-info {
-    color: #8fd3ff;
+    color: #32C6B5;
     white-space: nowrap;
+}
+
+.fotky-grid img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.dj-sekcia {
+    background-color: #121212;
+}
+
+.dj-karta {
+    position: relative;
+    height: 500px;
+    padding: 24px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 12px;
+    background-color: #090909;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.dj-karta img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(65%);
+}
+
+.dj-karta h3 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    color: white;
+    font-size: 24px;
+}
+
+.dj-karta button {
+    position: relative;
+    z-index: 1;
+    padding: 8px 24px;
+    border: 2px solid #777777;
+    border-radius: 20px;
+    background-color: #121212;
+    color: white;
+    cursor: pointer;
+}
+
+.dj-karta button:hover {
+    border-color: #32C6B5;
+    color: #32C6B5;
 }
 
 @media (max-width: 900px) {
@@ -237,20 +308,42 @@ nav a:hover {
         font-size: 32px;
     }
 
-    .akcie-sekcia {
-        padding: 48px 20px 55px;
-    }
-
     .akcie-grid {
         max-width: 488px;
         grid-template-columns: 1fr;
     }
 
-    .napoje-sekcia {
+    .plagat-karta {
+        height: auto;
+        aspect-ratio: 3 / 4;
+    }
+
+    .akcie-sekcia,
+    .napoje-sekcia,
+    .fotky-sekcia,
+    .dj-sekcia {
         padding: 48px 20px 55px;
     }
 
     .napoje-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .fotky-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .dj-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .fotky-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .dj-grid {
+        grid-template-columns: 1fr;
     }
 }

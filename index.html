@@ -7,124 +7,181 @@
     <link rel="stylesheet" href="basement.css">
 </head>
 <body>
-
-
-    <div class="hlavicka">
+    <header class="hlavicka">
         <div class="logo">BASEMENT</div>
         <nav>
             <a href="#domov">Domov</a>
             <a href="#akcie">Akcie</a>
             <a href="#napoje">Nápoje</a>
             <a href="#fotky">Fotky</a>
-            <a href="#pravidla">Pravidla</a>
+            <a href="#djs">Naši DJ</a>
             <a href="#rezervacia">Rezervacia</a>
             <a href="#kontakt">Kontakt</a>
         </nav>
-    </div>
+    </header>
 
-    <div class="hero" id="domov">
-        <img class="hero-obrazok" src="images/Revúci grizly na tanečnom parkete.png" alt="Atmosféra v klube BASEMENT">
-        <h1>VITAJTE V KLUBE BASEMENT</h1>
-        <button class="btn-rezervacia" type="button">Rezervovať stôl na akciu</button>
-    </div>
-
-    <div class="akcie-sekcia" id="akcie">
-        <div class="akcie-hlavicka">
-            <h2>NAJBLIŽŠIE AKCIE</h2>
+    <main>
+        <div class="hero" id="domov">
+            <img class="hero-obrazok" src="images/Revúci grizly na tanečnom parkete.png">
+            <h1>VITAJTE V KLUBE BASEMENT</h1>
+            <button class="btn-rezervacia" type="button">Rezervovať stôl na akciu</button>
         </div>
 
-        <div class="akcie-grid">
-            
-            
-            <div class="karta-akcia">
-                <img class="karta-obrazok" src="images/24102818492270.jpg" alt="">
-                <div class="datum-box">
-                    <p class="datum">15/11/2026</p>
-                    <p class="den">PIATOK</p>
-                </div>
+        <div class="akcie-sekcia" id="akcie">
+            <div class="akcie-hlavicka">
+                <h2>NAJBLIŽŠIE AKCIE</h2>
             </div>
 
-            
-            <div class="karta-akcia">
-                <img class="karta-obrazok" src="images/Gemini_Generated_Image_7m58u57m58u57m58.jpg" alt="">
-                <div class="datum-box">
-                    <p class="datum">1/12/2027</p>
-                    <p class="den">SOBOTA</p>
-                </div>
-            </div>
+            <div class="akcie-grid">
+                <article class="karta-akcia">
+                    <img class="karta-obrazok" src="images/24102818492270.jpg">
+                    <div class="datum-box">
+                        <p class="datum">15/11/2026</p>
+                        <p class="den">PIATOK</p>
+                    </div>
+                </article>
 
-            
-            <div class="karta-akcia">
-                <img class="karta-obrazok" src="images/Gemini_Generated_Image_w96szw96szw96szw.jpg" alt="">
-                <div class="datum-box">
-                    <p class="datum">27/11/2026</p>
-                    <p class="den">PIATOK</p>
-                </div>
-            </div>
+                <article class="karta-akcia">
+                    <img class="karta-obrazok" src="images/Gemini_Generated_Image_7m58u57m58u57m58.jpg">
+                    <div class="datum-box">
+                        <p class="datum">1/12/2027</p>
+                        <p class="den">SOBOTA</p>
+                    </div>
+                </article>
 
-        </div>
-    </div>
+                <article class="karta-akcia">
+                    <img class="karta-obrazok" src="images/Gemini_Generated_Image_w96szw96szw96szw.jpg">
+                    <div class="datum-box">
+                        <p class="datum">27/11/2026</p>
+                        <p class="den">PIATOK</p>
+                    </div>
+                </article>
 
-    <div class="napoje-sekcia" id="napoje">
-        <div class="napoje-hlavicka">
-            <h2>NÁPOJE</h2>
-        </div>
+                <article class="karta-akcia">
+                    <img class="karta-obrazok" src="images/Rapový koncertný plagát Basement Praha.png">
+                    <div class="datum-box">
+                        <p class="datum">28/11/2026</p>
+                        <p class="den">STREDA</p>
+                    </div>
+                </article>
 
-        <div class="napoje-grid">
-            <div class="napoj-kategoria">
-                <h3>Nealkoholické</h3>
-                <p>Cola <span class="napoj-info">2,50 € 0 %</span></p>
-                <p>Malinovka <span class="napoj-info">2,50 € 0 %</span></p>
-                <p>Voda <span class="napoj-info">1,50 € 0 %</span></p>
-                <p>Tonic <span class="napoj-info">2,50 € 0 %</span></p>
-                <p>Džús <span class="napoj-info">2,50 € 0 %</span></p>
-            </div>
+                <article class="karta-akcia">
+                    <img class="karta-obrazok" src="images/Neónový hardcore rave plagát v Prahe (1).png">
+                    <div class="datum-box">
+                        <p class="datum">18/07/2026</p>
+                        <p class="den">SOBOTA</p>
+                    </div>
+                </article>
 
-            <div class="napoj-kategoria">
-                <h3>Pivo</h3>
-                <p>Svetlé čapované <span class="napoj-info">3,50 € 5 %</span></p>
-                <p>Nealkoholické pivo <span class="napoj-info">3,00 € 0 %</span></p>
-                <p>IPA <span class="napoj-info">4,00 € 6 %</span></p>
-                <p>Radler <span class="napoj-info">3,50 € 2 %</span></p>
-                <p>Fľaškové pivo <span class="napoj-info">3,50 € 5 %</span></p>
-            </div>
-
-            <div class="napoj-kategoria">
-                <h3>Víno</h3>
-                <p>Biele víno <span class="napoj-info">4,50 € 12 %</span></p>
-                <p>Červené víno <span class="napoj-info">4,50 € 12 %</span></p>
-                <p>Ružové víno <span class="napoj-info">4,50 € 12 %</span></p>
-                <p>Prosecco <span class="napoj-info">5,50 € 11 %</span></p>
-                <p>Nealkoholický sekt <span class="napoj-info">4,50 € 0 %</span></p>
-            </div>
-
-            <div class="napoj-kategoria">
-                <h3>Koktaily</h3>
-                <p>Mojito <span class="napoj-info">7,50 €  10 %</span></p>
-                <p>Cuba Libre <span class="napoj-info">7,50 €  12 %</span></p>
-                <p>Gin Tonic <span class="napoj-info">7,50 €  10 %</span></p>
-                <p>Sex on the Beach <span class="napoj-info">8,00 €  10 %</span></p>
-                <p>Aperol Spritz <span class="napoj-info">8,00 €  9 %</span></p>
-            </div>
-
-            <div class="napoj-kategoria">
-                <h3>Destiláty</h3>
-                <p>Vodka <span class="napoj-info">4,00 € 40 %</span></p>
-                <p>Rum <span class="napoj-info">4,50 € 40 %</span></p>
-                <p>Gin <span class="napoj-info">4,50 € 40 %</span></p>
-                <p>Tequila <span class="napoj-info">5,00 € 38 %</span></p>
-                <p>Whiskey <span class="napoj-info">5,00 € 40 %</span></p>
-            </div>
-
-            <div class="napoj-kategoria">
-                <h3>Party Boxy</h3>
-                <p>Vodka a energy drink <span class="napoj-info">39,00 €  8 %</span></p>
-                <p>Rum a cola <span class="napoj-info">39,00 €  8 %</span></p>
-                <p>Gin a tonic <span class="napoj-info">39,00 €  8 %</span></p>
-                <p>Tequila a džús <span class="napoj-info">42,00 €  8 %</span></p>
-                <p>Prosecco a džús <span class="napoj-info">35,00 €  7 %</span></p>
+                <article class="karta-akcia plagat-karta">
+                    <img class="karta-obrazok" src="images/images (2).jpg">
+                    <div class="datum-box">
+                        <p class="datum">31/10/2026</p>
+                        <p class="den">PIATOK</p>
+                    </div>
+                </article>
             </div>
         </div>
-    </div>
+
+        <div class="napoje-sekcia" id="napoje">
+            <div class="napoje-hlavicka">
+                <h2>NÁPOJE</h2>
+            </div>
+
+            <div class="napoje-grid">
+                <article class="napoj-kategoria">
+                    <h3>Nealkoholické</h3>
+                    <p>Cola <span class="napoj-info">2,50 €</span></p>
+                    <p>Malinovka <span class="napoj-info">2,50 €</span></p>
+                    <p>Voda <span class="napoj-info">1,50 €</span></p>
+                    <p>Tonic <span class="napoj-info">2,50 €</span></p>
+                    <p>Džús <span class="napoj-info">2,50 €</span></p>
+                </article>
+
+                <article class="napoj-kategoria">
+                    <h3>Pivo</h3>
+                    <p>Svetlé čapované <span class="napoj-info">3,50 €</span></p>
+                    <p>Nealkoholické pivo <span class="napoj-info">3,00 €</span></p>
+                    <p>IPA <span class="napoj-info">4,00 €</span></p>
+                    <p>Radler <span class="napoj-info">3,50 €</span></p>
+                    <p>Fľaškové pivo <span class="napoj-info">3,50 €</span></p>
+                </article>
+
+                <article class="napoj-kategoria">
+                    <h3>Víno</h3>
+                    <p>Biele víno <span class="napoj-info">4,50 €</span></p>
+                    <p>Červené víno <span class="napoj-info">4,50 €</span></p>
+                    <p>Ružové víno <span class="napoj-info">4,50 €</span></p>
+                    <p>Prosecco <span class="napoj-info">5,50 €</span></p>
+                    <p>Nealkoholický sekt <span class="napoj-info">4,50 €</span></p>
+                </article>
+
+                <article class="napoj-kategoria">
+                    <h3>Koktaily</h3>
+                    <p>Mojito <span class="napoj-info">7,50 €</span></p>
+                    <p>Cuba Libre <span class="napoj-info">7,50 €</span></p>
+                    <p>Gin Tonic <span class="napoj-info">7,50 €</span></p>
+                    <p>Sex on the Beach <span class="napoj-info">8,00 €</span></p>
+                    <p>Aperol Spritz <span class="napoj-info">8,00 €</span></p>
+                </article>
+
+                <article class="napoj-kategoria">
+                    <h3>Destiláty</h3>
+                    <p>Vodka <span class="napoj-info">4,00 €</span></p>
+                    <p>Rum <span class="napoj-info">4,50 €</span></p>
+                    <p>Gin <span class="napoj-info">4,50 €</span></p>
+                    <p>Tequila <span class="napoj-info">5,00 €</span></p>
+                    <p>Whiskey <span class="napoj-info">5,00 €</span></p>
+                </article>
+
+                <article class="napoj-kategoria">
+                    <h3>Party Boxy</h3>
+                    <p>Vodka a energy drink <span class="napoj-info">39,00 €</span></p>
+                    <p>Rum a cola <span class="napoj-info">39,00 €</span></p>
+                    <p>Gin a tonic <span class="napoj-info">39,00 €</span></p>
+                    <p>Tequila a džús <span class="napoj-info">42,00 €</span></p>
+                    <p>Prosecco a džús <span class="napoj-info">35,00 €</span></p>
+                </article>
+            </div>
+        </div>
+
+        <div class="fotky-sekcia" id="fotky">
+            <div class="fotky-hlavicka">
+                <h2>FOTKY Z KLUBU</h2>
+            </div>
+
+            <div class="fotky-grid">
+                <img src="images/basement-1.webp">
+                <img src="images/basement-2.png">
+                <img src="images/basement-3.jpg">
+            </div>
+        </div>
+
+        <div class="dj-sekcia" id="djs">
+            <div class="dj-hlavicka">
+                <h2>NAŠI DJ</h2>
+            </div>
+
+            <div class="dj-grid">
+                <article class="dj-karta">
+                    <img src="images/Gemini_Generated_Image_8xk62k8xk62k8xk6.jpg">
+                    <h3>DYNAMO</h3>
+                    <button type="button">VIAC</button>
+                </article>
+
+                <article class="dj-karta">
+                    <img src="images/Gemini_Generated_Image_ssyvqpssyvqpssyv.jpg">
+                    <h3>HRUŠKY</h3>
+                    <button type="button">VIAC</button>
+                </article>
+
+                <article class="dj-karta">
+                    <img src="images/Gemini_Generated_Image_ouk1p7ouk1p7ouk1.jpg">
+                    <h3>ŠNURKY</h3>
+                    <button type="button">VIAC</button>
+                </article>
+            </div>
+        </div>
+    </main>
 </body>
 </html>
