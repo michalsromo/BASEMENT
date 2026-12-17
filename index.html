@@ -15,6 +15,7 @@
             <a class="nav-link" href="#napoje">Nápoje</a>
             <a class="nav-link" href="#fotky">Fotky</a>
             <a class="nav-link" href="#djs">Naši DJ</a>
+            <a class="nav-link" href="#vip">VIP</a>
             <a class="nav-link" href="#rezervacia">Rezervácia</a>
             <a class="nav-link" href="#kontakt">Kontakt</a>
         </nav>
@@ -151,9 +152,9 @@
             </div>
 
             <div class="fotky-grid">
-                <img src="images/basement-1.webp" alt="Interiér klubu BASEMENT">
+                <img src="images\Neónový kyberpunkový nočný klub.png" alt="Interiér klubu BASEMENT">
                 <img src="images/basement-2.png" alt="Atmosféra v klube BASEMENT">
-                <img src="images/basement-3.jpg" alt="Návštevníci klubu BASEMENT">
+                <img src="images\Gemini_Generated_Image_03b80ecd2fb5b2d3.jpeg" alt="Návštevníci klubu BASEMENT">
             </div>
         </div>
 
@@ -164,7 +165,7 @@
 
             <div class="dj-grid">
                 <div class="dj-karta">
-                    <img src="images/Gemini_Generated_Image_8xk62k8xk62k8xk6.jpg" alt="DJ DYNAMO">
+                    <img src="images\Gemini_Generated_Image_da8d804fa41018ca.jpeg" alt="DJ DYNAMO">
                     <h3>DYNAMO</h3>
                     <a class="dj-viac" href="dynamo.html">VIAC</a>
                 </div>
@@ -183,6 +184,28 @@
             </div>
         </div>
 
+        <div class="vip-sekcia" id="vip">
+            <div class="vip-hlavicka">
+                <h2>VIP STOLY</h2>
+            </div>
+
+            <div class="vip-grid">
+                <div class="vip-fotky">
+                    <img src="images/Gemini_Generated_Image_262e26d1cfb60a30.jpeg" alt="VIP salónik s fialovým osvetlením">
+                    <img src="images/Gemini_Generated_Image_262e26d1cfb60a30 (1).jpeg" alt="VIP salónik s tyrkysovým osvetlením">
+                </div>
+
+                <div class="vip-info">
+                    <h1>Informácie o VIP miestach</h1>
+                    <p>VIP stoly nie sú pre žiadne páratka, do VIP chodia len exkluzívni zákazníci.</p>
+                    <p>VIP sekcia má aj vlastného SBS-kara Deniska, ktorý sa s nikým nezdržiava.</p>
+                    <p>Vo VIP je dovolené všetko až do tej doby kým sa Denisko neprestane smiať.</p>
+                    <p>Do VIP si môžete objednať exkluzívne fľaše šampanského, a VIP párty boxy.</p>
+                    <p>Rezerváciu stola dobre zvážte vopred, či to tam zvládnete.</p>
+                </div>
+            </div>
+        </div>
+
         <div class="rezervacia-sekcia" id="rezervacia">
             <div class="rezervacia-hlavicka">
                 <h2>REZERVÁCIA</h2>
@@ -194,18 +217,22 @@
                     <form class="rezervacia-form">
                         <label class="rezervacia-pole">
                             Meno
-                            <input name="meno" type="text" required>
+                            <input name="meno" type="text">
                         </label>
 
                         <label class="rezervacia-pole">
                             E-mail
-                            <input name="email" type="email" required>
+                            <input name="email" type="email">
                         </label>
 
                         <div class="rezervacia-typy">
                             <p>Druh stola</p>
                             <label class="rezervacia-volba">
-                                <input type="radio" name="druh-stola" value="bezny" required>
+                                <input type="radio" name="druh-stola" value="bezny">
+                                <span>Bežný vstup — 16 €</span>
+                            </label>
+                            <label class="rezervacia-volba">
+                                <input type="radio" name="druh-stola" value="bezny">
                                 <span>Bežný stôl — najviac 5 osôb — 44,90 €</span>
                             </label>
                             <label class="rezervacia-volba">
@@ -217,7 +244,7 @@
                         <label class="rezervacia-pole rezervacia-pocet">
                             Počet osôb - bežný stôl (max. 5)
                             <select name="pocet-osob-bezny">
-                                <option value="">Vyber počet osôb</option>
+                                <option>Vyber počet osôb</option>
                                 <option value="1">1 osoba</option>
                                 <option value="2">2 osoby</option>
                                 <option value="3">3 osoby</option>
@@ -229,7 +256,7 @@
                         <label class="rezervacia-pole rezervacia-pocet">
                             Počet osôb - VIP stôl (max. 12)
                             <select name="pocet-osob-vip">
-                                <option value="">Vyber počet osôb</option>
+                                <option>Vyber počet osôb</option>
                                 <option value="1">1 osoba</option>
                                 <option value="2">2 osoby</option>
                                 <option value="3">3 osoby</option>
@@ -247,8 +274,8 @@
 
                         <label class="rezervacia-pole rezervacia-cas">
                             Čas (20:00 - 04:00)
-                            <select name="cas" required>
-                                <option value="">Vyber čas</option>
+                            <select name="cas">
+                                <option>Vyber čas</option>
                                 <option value="20:00">20:00</option>
                                 <option value="20:30">20:30</option>
                                 <option value="21:00">21:00</option>
@@ -271,14 +298,14 @@
 
                         <label class="rezervacia-pole rezervacia-akcie">
                             Akcia
-                            <select name="akcia" required>
-                                <option value="">Vyber akciu</option>
-                                <option value="15/11/2026">15/11/2026 - PIATOK</option>
-                                <option value="1/12/2027">1/12/2027 - SOBOTA</option>
-                                <option value="27/11/2026">27/11/2026 - PIATOK</option>
-                                <option value="28/11/2026">28/11/2026 - STREDA</option>
-                                <option value="18/07/2026">18/07/2026 - SOBOTA</option>
-                                <option value="31/10/2026">31/10/2026 - PIATOK</option>
+                            <select name="akcia">
+                                <option>Vyber akciu</option>
+                                <option value="15/11/2026">15/11/2026 - DJ EKG</option>
+                                <option value="1/12/2027">1/12/2027 - PTK</option>
+                                <option value="27/11/2026">27/11/2026 - BACK TO SCHOOL PARTY</option>
+                                <option value="28/11/2026">28/11/2026 - SEPAR</option>
+                                <option value="18/07/2026">18/07/2026 - HOLY PRIEST</option>
+                                <option value="31/10/2026">31/10/2026 - HALLOWEEN TECHNO</option>
                             </select>
                         </label>
 
