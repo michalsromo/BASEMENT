@@ -14,7 +14,10 @@ body {
     width: 100%;
     height: 72px;
     box-sizing: border-box;
-    padding: 0 32px;
+    padding-top: 0;
+    padding-right: 32px;
+    padding-bottom: 0;
+    padding-left: 32px;
     background-color: black;
     display: flex;
     align-items: center;
@@ -34,16 +37,16 @@ nav {
     align-items: center;
 }
 
-nav a {
+nav .nav-link {
     margin-left: 22px;
     color: white;
     font-size: 13px;
     font-weight: bold;
-    text-decoration: none;
     text-transform: uppercase;
+    text-decoration: none;
 }
 
-nav a:hover {
+nav .nav-link:hover {
     color: #32C6B5;
 }
 
@@ -76,37 +79,68 @@ nav a:hover {
 .hero h1 {
     position: relative;
     z-index: 1;
-    margin: 0 20px 28px;
+    margin-top: 0;
+    margin-right: 20px;
+    margin-bottom: 28px;
+    margin-left: 20px;
     font-size: 44px;
     letter-spacing: 2px;
     text-transform: uppercase;
 }
 
 .btn-rezervacia {
+    display: inline-block;
     position: relative;
     z-index: 1;
-    padding: 14px 32px;
+    padding-top: 14px;
+    padding-right: 32px;
+    padding-bottom: 14px;
+    padding-left: 32px;
     border: 1px solid #32C6B5;
     border-radius: 4px;
     background-color: #32C6B5;
     color: #121212;
     font-size: 14px;
     font-weight: bold;
-    cursor: pointer;
+    text-decoration: none;
 }
 
 .btn-rezervacia:hover {
     background-color: #28A99B;
 }
 
-.akcie-sekcia,
-.napoje-sekcia,
-.fotky-sekcia,
-.dj-sekcia {
-    padding: 48px 9% 55px;
+.akcie-sekcia {
+    padding-top: 48px;
+    padding-right: 9%;
+    padding-bottom: 55px;
+    padding-left: 9%;
 }
 
-.akcie-sekcia,
+.napoje-sekcia {
+    padding-top: 48px;
+    padding-right: 9%;
+    padding-bottom: 55px;
+    padding-left: 9%;
+}
+
+.fotky-sekcia {
+    padding-top: 48px;
+    padding-right: 9%;
+    padding-bottom: 55px;
+    padding-left: 9%;
+}
+
+.dj-sekcia {
+    padding-top: 48px;
+    padding-right: 9%;
+    padding-bottom: 55px;
+    padding-left: 9%;
+}
+
+.akcie-sekcia {
+    background-color: #1A2434;
+}
+
 .fotky-sekcia {
     background-color: #1A2434;
 }
@@ -117,15 +151,39 @@ nav a:hover {
 
 .akcie-hlavicka {
     max-width: 1200px;
-    margin: 0 auto 36px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 36px;
+    margin-left: auto;
     padding-bottom: 20px;
     border-bottom: 1px solid #2D6263;
     text-align: center;
 }
 
-.akcie-hlavicka h2,
-.napoje-hlavicka h2,
-.fotky-hlavicka h2,
+.akcie-hlavicka h2 {
+    color: #32C6B5;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
+}
+
+.napoje-hlavicka h2 {
+    color: #32C6B5;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
+}
+
+.fotky-hlavicka h2 {
+    color: #32C6B5;
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
+}
+
 .dj-hlavicka h2 {
     color: #32C6B5;
     font-size: 32px;
@@ -134,12 +192,42 @@ nav a:hover {
     text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
 }
 
-.akcie-grid,
-.napoje-grid,
-.fotky-grid,
+.akcie-grid {
+    max-width: 1200px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.napoje-grid {
+    max-width: 1200px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.fotky-grid {
+    max-width: 1200px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
 .dj-grid {
     max-width: 1200px;
-    margin: 0 auto;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
 }
@@ -148,8 +236,14 @@ nav a:hover {
     gap: 28px;
 }
 
-.napoje-grid,
-.fotky-grid,
+.napoje-grid {
+    gap: 18px;
+}
+
+.fotky-grid {
+    gap: 18px;
+}
+
 .dj-grid {
     gap: 18px;
 }
@@ -157,7 +251,10 @@ nav a:hover {
 .karta-akcia {
     position: relative;
     height: 488px;
-    padding: 28px;
+    padding-top: 28px;
+    padding-right: 28px;
+    padding-bottom: 28px;
+    padding-left: 28px;
     box-sizing: border-box;
     background-color: black;
     border-radius: 4px;
@@ -190,22 +287,47 @@ nav a:hover {
     margin-top: 4px;
 }
 
-.napoje-hlavicka,
-.fotky-hlavicka,
+.napoje-hlavicka {
+    max-width: 1200px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 28px;
+    margin-left: auto;
+    text-align: center;
+}
+
+.fotky-hlavicka {
+    max-width: 1200px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 28px;
+    margin-left: auto;
+    text-align: center;
+}
+
 .dj-hlavicka {
     max-width: 1200px;
-    margin: 0 auto 28px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 28px;
+    margin-left: auto;
     text-align: center;
 }
 
 .napoj-kategoria {
-    padding: 18px;
+    padding-top: 18px;
+    padding-right: 18px;
+    padding-bottom: 18px;
+    padding-left: 18px;
     background-color: #1A2434;
     border-radius: 4px;
 }
 
 .napoj-kategoria h3 {
-    margin: 0 0 8px;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 8px;
+    margin-left: 0;
     font-size: 18px;
 }
 
@@ -213,7 +335,10 @@ nav a:hover {
     display: flex;
     justify-content: space-between;
     gap: 8px;
-    margin: 8px 0;
+    margin-top: 8px;
+    margin-right: 0;
+    margin-bottom: 8px;
+    margin-left: 0;
     font-size: 14px;
 }
 
@@ -236,7 +361,10 @@ nav a:hover {
 .dj-karta {
     position: relative;
     height: 500px;
-    padding: 24px;
+    padding-top: 24px;
+    padding-right: 24px;
+    padding-bottom: 24px;
+    padding-left: 24px;
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
@@ -259,25 +387,265 @@ nav a:hover {
 .dj-karta h3 {
     position: relative;
     z-index: 1;
-    margin: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    margin-left: 0;
     color: white;
     font-size: 24px;
 }
 
-.dj-karta button {
+.dj-viac {
     position: relative;
     z-index: 1;
-    padding: 8px 24px;
+    padding-top: 8px;
+    padding-right: 24px;
+    padding-bottom: 8px;
+    padding-left: 24px;
     border: 2px solid #777777;
     border-radius: 20px;
     background-color: #121212;
     color: white;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.dj-viac:hover {
+    border-color: #32C6B5;
+    color: #32C6B5;
+}
+
+.rezervacia-sekcia {
+    padding-top: 48px;
+    padding-right: 9%;
+    padding-bottom: 55px;
+    padding-left: 9%;
+    background-color: #1A2434;
+}
+
+.rezervacia-hlavicka {
+    max-width: 1200px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 28px;
+    margin-left: auto;
+    text-align: center;
+}
+
+.rezervacia-hlavicka h2 {
+    margin-bottom: 12px;
+    color: #32C6B5;
+    font-size: 32px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
+}
+
+.rezervacia-grid {
+    max-width: 1200px;
+    margin-top: 0;
+    margin-right: auto;
+    margin-bottom: 0;
+    margin-left: auto;
+}
+
+.rezervacia-karta {
+    padding-top: 28px;
+    padding-right: 28px;
+    padding-bottom: 28px;
+    padding-left: 28px;
+    border: 1px solid #2D6263;
+    border-radius: 6px;
+    background-color: #121212;
+}
+
+.rezervacia-karta h3 {
+    margin-top: 0;
+    color: #32C6B5;
+    font-size: 22px;
+}
+
+.rezervacia-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.rezervacia-typy {
+    grid-column: 1 / 3;
+}
+
+.rezervacia-cas {
+    grid-column: 1 / 3;
+}
+
+.rezervacia-akcie {
+    grid-column: 1 / 3;
+}
+
+.rezervacia-typy p {
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 8px;
+    margin-left: 0;
+    color: #dddddd;
+    font-weight: bold;
+}
+
+.rezervacia-volba {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding-top: 14px;
+    padding-right: 14px;
+    padding-bottom: 14px;
+    padding-left: 14px;
+    border: 1px solid #2D6263;
+    border-radius: 4px;
+    background-color: #1A2434;
+    color: white;
     cursor: pointer;
 }
 
-.dj-karta button:hover {
+.rezervacia-volba input {
+    width: 18px;
+    height: 18px;
+    accent-color: #32C6B5;
+}
+
+.rezervacia-pole {
+    color: #dddddd;
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.rezervacia-pole input {
+    width: 100%;
+    box-sizing: border-box;
+    padding-top: 11px;
+    padding-right: 11px;
+    padding-bottom: 11px;
+    padding-left: 11px;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    background-color: #1A2434;
+    color: white;
+    font: inherit;
+}
+
+.rezervacia-pole select {
+    width: 100%;
+    box-sizing: border-box;
+    padding-top: 11px;
+    padding-right: 11px;
+    padding-bottom: 11px;
+    padding-left: 11px;
+    border: 1px solid #555555;
+    border-radius: 4px;
+    background-color: #1A2434;
+    color: white;
+    font: inherit;
+}
+
+.rezervacia-pole input:focus {
     border-color: #32C6B5;
+    outline: 1px solid #32C6B5;
+}
+
+.rezervacia-pole select:focus {
+    border-color: #32C6B5;
+    outline: 1px solid #32C6B5;
+}
+
+.rezervacia-potvrdzovacia-akcia {
+    grid-column: 1 / 3;
+    display: block;
+}
+
+.rezervacia-potvrdzovacia-prepinac {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.rezervacia-tlacidlo {
+    display: block;
+    margin-top: 8px;
+    padding-top: 13px;
+    padding-right: 13px;
+    padding-bottom: 13px;
+    padding-left: 13px;
+    border-radius: 4px;
+    background-color: #32C6B5;
+    color: #121212;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+.rezervacia-tlacidlo:hover {
+    background-color: #28A99B;
+}
+
+.rezervacia-potvrdzovacia-akcia:focus-within .rezervacia-tlacidlo {
+    outline: 2px solid white;
+}
+
+.rezervacia-prekrytie {
+    position: fixed;
+    z-index: 10;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+.rezervacia-potvrdzovacia-prepinac:checked + .rezervacia-prekrytie {
+    display: flex;
+}
+
+.rezervacia-okno {
+    max-width: 420px;
+    padding-top: 32px;
+    padding-right: 32px;
+    padding-bottom: 32px;
+    padding-left: 32px;
+    border: 1px solid #32C6B5;
+    border-radius: 6px;
+    background-color: #121212;
+    color: white;
+    text-align: center;
+}
+
+.rezervacia-okno strong {
+    display: block;
+    margin-bottom: 20px;
     color: #32C6B5;
+    font-size: 22px;
+}
+
+.rezervacia-zatvor {
+    display: inline-block;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    border-radius: 4px;
+    background-color: #32C6B5;
+    color: #121212;
+    font-weight: bold;
 }
 
 @media (max-width: 900px) {
@@ -287,7 +655,10 @@ nav a:hover {
         flex-direction: column;
         align-items: flex-start;
         gap: 8px;
-        padding: 12px 20px;
+        padding-top: 12px;
+        padding-right: 20px;
+        padding-bottom: 12px;
+        padding-left: 20px;
     }
 
     nav {
@@ -295,8 +666,11 @@ nav a:hover {
         overflow-x: auto;
     }
 
-    nav a {
-        margin: 0 14px 0 0;
+    nav .nav-link {
+        margin-top: 0;
+        margin-right: 14px;
+        margin-bottom: 0;
+        margin-left: 0;
         white-space: nowrap;
     }
 
@@ -318,11 +692,32 @@ nav a:hover {
         aspect-ratio: 3 / 4;
     }
 
-    .akcie-sekcia,
-    .napoje-sekcia,
-    .fotky-sekcia,
+    .akcie-sekcia {
+        padding-top: 48px;
+        padding-right: 20px;
+        padding-bottom: 55px;
+        padding-left: 20px;
+    }
+
+    .napoje-sekcia {
+        padding-top: 48px;
+        padding-right: 20px;
+        padding-bottom: 55px;
+        padding-left: 20px;
+    }
+
+    .fotky-sekcia {
+        padding-top: 48px;
+        padding-right: 20px;
+        padding-bottom: 55px;
+        padding-left: 20px;
+    }
+
     .dj-sekcia {
-        padding: 48px 20px 55px;
+        padding-top: 48px;
+        padding-right: 20px;
+        padding-bottom: 55px;
+        padding-left: 20px;
     }
 
     .napoje-grid {
@@ -336,6 +731,17 @@ nav a:hover {
     .dj-grid {
         grid-template-columns: 1fr 1fr;
     }
+
+    .rezervacia-sekcia {
+        padding-top: 48px;
+        padding-right: 20px;
+        padding-bottom: 55px;
+        padding-left: 20px;
+    }
+
+    .rezervacia-grid {
+        max-width: 600px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -346,4 +752,32 @@ nav a:hover {
     .dj-grid {
         grid-template-columns: 1fr;
     }
+
+    .rezervacia-karta {
+        padding-top: 20px;
+        padding-right: 20px;
+        padding-bottom: 20px;
+        padding-left: 20px;
+    }
+
+    .rezervacia-form {
+        grid-template-columns: 1fr;
+    }
+
+    .rezervacia-typy {
+        grid-column: 1;
+    }
+
+    .rezervacia-cas {
+        grid-column: 1;
+    }
+
+    .rezervacia-akcie {
+        grid-column: 1;
+    }
+
+    .rezervacia-potvrdzovacia-akcia {
+        grid-column: 1;
+    }
+
 }
