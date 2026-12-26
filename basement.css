@@ -497,6 +497,74 @@ nav .nav-link:hover {
     background-color: #1A2434;
 }
 
+.kontakt-sekcia {
+    padding: 48px 9% 55px;
+    background-color: #121212;
+}
+
+.kontakt-hlavicka {
+    max-width: 1200px;
+    margin: 0 auto 28px;
+    text-align: center;
+}
+
+.kontakt-hlavicka h2 {
+    margin-bottom: 12px;
+    color: #32C6B5;
+    font-size: 40px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
+}
+
+.kontakt-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.kontakt-karta {
+    padding: 28px;
+    border: 1px solid #2D6263;
+    border-radius: 6px;
+    background-color: #1A2434;
+    text-align: center;
+}
+
+.kontakt-obrazok {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    margin-top: 16px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.kontakt-karta h3 {
+    margin-top: 0;
+    color: #32C6B5;
+    font-size: 22px;
+}
+
+.kontakt-karta p,
+.kontakt-karta address {
+    margin: 8px 0;
+    color: #dddddd;
+    font-size: 16px;
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.kontakt-karta a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.kontakt-karta a:hover {
+    color: #32C6B5;
+}
+
 .rezervacia-hlavicka {
     max-width: 1200px;
     margin-top: 0;
@@ -828,6 +896,14 @@ nav .nav-link:hover {
         padding-left: 20px;
     }
 
+    .kontakt-sekcia {
+        padding: 48px 20px 55px;
+    }
+
+    .kontakt-grid {
+        grid-template-columns: 1fr;
+    }
+
     .rezervacia-grid {
         max-width: 600px;
     }
@@ -839,6 +915,7 @@ nav .nav-link:hover {
     .fotky-hlavicka h2,
     .dj-hlavicka h2,
     .vip-hlavicka h2,
+    .kontakt-hlavicka h2,
     .rezervacia-hlavicka h2 {
         font-size: 34px;
     }
