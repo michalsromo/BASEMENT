@@ -179,36 +179,15 @@ nav .nav-link:hover {
     text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
 }
 
-.napoje-hlavicka h2 {
-    color: #32C6B5;
-    font-size: 40px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
-}
-
-.fotky-hlavicka h2 {
-    color: #32C6B5;
-    font-size: 40px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
-}
-
-.dj-hlavicka h2 {
-    color: #32C6B5;
-    font-size: 40px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
-}
-
 .vip-hlavicka {
     max-width: 1200px;
     margin: 0 auto 28px;
     text-align: center;
 }
 
+.napoje-hlavicka h2,
+.fotky-hlavicka h2,
+.dj-hlavicka h2,
 .vip-hlavicka h2 {
     color: #32C6B5;
     font-size: 40px;
