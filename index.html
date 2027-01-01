@@ -6,6 +6,7 @@
 
     <title>BASEMENT-nočný klub</title>
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="basement.css">
 </head>
 
@@ -14,14 +15,14 @@
         <div class="logo">BASEMENT</div>
 
         <nav>
-            <a class="nav-link" href="#domov">Domov</a>
-            <a class="nav-link" href="#akcie">Akcie</a>
-            <a class="nav-link" href="#napoje">Nápoje</a>
-            <a class="nav-link" href="#fotky">Fotky</a>
-            <a class="nav-link" href="#djs">ZAMESTNANCI</a>
-            <a class="nav-link" href="#vip">VIP</a>
-            <a class="nav-link" href="#rezervacia">Rezervácia</a>
-            <a class="nav-link" href="#kontakt">Kontakt</a>
+            <a class="nav-link" href="#domov"><i class="fa-solid fa-house" aria-hidden="true"></i><span>Domov</span></a>
+            <a class="nav-link" href="#akcie"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i><span>Akcie</span></a>
+            <a class="nav-link" href="#napoje"><i class="fa-solid fa-wine-glass" aria-hidden="true"></i><span>Nápoje</span></a>
+            <a class="nav-link" href="#fotky"><i class="fa-solid fa-camera" aria-hidden="true"></i><span>Fotky</span></a>
+            <a class="nav-link" href="#djs"><i class="fa-solid fa-users" aria-hidden="true"></i><span>ZAMESTNANCI</span></a>
+            <a class="nav-link" href="#vip"><i class="fa-solid fa-crown" aria-hidden="true"></i><span>VIP</span></a>
+            <a class="nav-link" href="#rezervacia"><i class="fa-solid fa-ticket" aria-hidden="true"></i><span>Rezervácia</span></a>
+            <a class="nav-link" href="#kontakt"><i class="fa-solid fa-phone" aria-hidden="true"></i><span>Kontakt</span></a>
         </nav>
     </header>
 
@@ -34,7 +35,7 @@
             >
 
             <h1>VITAJTE V KLUBE BASEMENT</h1>
-            <a class="btn-rezervacia" href="#rezervacia">Rezervovať stôl na akciu</a>
+            <a class="btn-rezervacia" href="#rezervacia"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Rezervovať stôl na akciu</a>
         </section>
 
         <section class="akcie-sekcia" id="akcie">
@@ -100,7 +101,7 @@
 
             <div class="napoje-grid">
                 <div class="napoj-kategoria">
-                    <h3>Nealkoholické</h3>
+                    <h3><i class="fa-solid fa-glass-water" aria-hidden="true"></i> Nealkoholické</h3>
                     <p>Cola <span class="napoj-info">2,50 €</span></p>
                     <p>Malinovka <span class="napoj-info">2,50 €</span></p>
                     <p>Voda <span class="napoj-info">1,50 €</span></p>
@@ -109,7 +110,7 @@
                 </div>
 
                 <div class="napoj-kategoria">
-                    <h3>Pivo</h3>
+                    <h3><i class="fa-solid fa-beer-mug-empty" aria-hidden="true"></i> Pivo</h3>
                     <p>Svetlé čapované <span class="napoj-info">3,50 €</span></p>
                     <p>Nealkoholické pivo <span class="napoj-info">3,00 €</span></p>
                     <p>IPA <span class="napoj-info">4,00 €</span></p>
@@ -118,7 +119,7 @@
                 </div>
 
                 <div class="napoj-kategoria">
-                    <h3>Víno</h3>
+                    <h3><i class="fa-solid fa-wine-glass" aria-hidden="true"></i> Víno</h3>
                     <p>Biele víno <span class="napoj-info">4,50 €</span></p>
                     <p>Červené víno <span class="napoj-info">4,50 €</span></p>
                     <p>Ružové víno <span class="napoj-info">4,50 €</span></p>
@@ -127,7 +128,7 @@
                 </div>
 
                 <div class="napoj-kategoria">
-                    <h3>Koktaily</h3>
+                    <h3><i class="fa-solid fa-martini-glass-citrus" aria-hidden="true"></i> Koktaily</h3>
                     <p>Mojito <span class="napoj-info">7,50 €</span></p>
                     <p>Cuba Libre <span class="napoj-info">7,50 €</span></p>
                     <p>Gin Tonic <span class="napoj-info">7,50 €</span></p>
@@ -136,7 +137,7 @@
                 </div>
 
                 <div class="napoj-kategoria">
-                    <h3>Destiláty</h3>
+                    <h3><i class="fa-solid fa-bottle-droplet" aria-hidden="true"></i> Destiláty</h3>
                     <p>Vodka <span class="napoj-info">4,00 €</span></p>
                     <p>Rum <span class="napoj-info">4,50 €</span></p>
                     <p>Gin <span class="napoj-info">4,50 €</span></p>
@@ -145,7 +146,7 @@
                 </div>
 
                 <div class="napoj-kategoria">
-                    <h3>Party Boxy</h3>
+                    <h3><i class="fa-solid fa-champagne-glasses" aria-hidden="true"></i> Party Boxy</h3>
                     <p>Vodka a energy drink <span class="napoj-info">39,00 €</span></p>
                     <p>Rum a cola <span class="napoj-info">39,00 €</span></p>
                     <p>Gin a tonic <span class="napoj-info">39,00 €</span></p>
@@ -295,17 +296,17 @@
 
                             <label class="rezervacia-volba">
                                 <input type="radio" name="druh-vstupu" value="bezny-vstup">
-                                <span>Bežný vstup — 16 €</span>
+                                <span><i class="fa-solid fa-ticket" aria-hidden="true"></i> Bežný vstup — 16 €</span>
                             </label>
 
                             <label class="rezervacia-volba">
                                 <input type="radio" name="druh-vstupu" value="bezny-stol">
-                                <span>Bežný stôl — 44,90 €</span>
+                                <span><i class="fa-solid fa-chair" aria-hidden="true"></i> Bežný stôl — 44,90 €</span>
                             </label>
 
                             <label class="rezervacia-volba">
                                 <input type="radio" name="druh-vstupu" value="vip">
-                                <span>VIP stôl — 89.90 €</span>
+                                <span><i class="fa-solid fa-crown" aria-hidden="true"></i> VIP stôl — 89.90 €</span>
                             </label>
                         </div>
 

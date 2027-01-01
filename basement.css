@@ -49,6 +49,12 @@ nav .nav-link {
     text-decoration: none;
 }
 
+nav .nav-link i {
+    margin-right: 6px;
+    color: #32C6B5;
+    font-size: 13px;
+}
+
 nav .nav-link:hover {
     color: #32C6B5;
 }
@@ -195,6 +201,7 @@ nav .nav-link:hover {
     letter-spacing: 2px;
     text-shadow: 0 0 8px rgba(50, 198, 181, 0.3);
 }
+
 
 .akcie-grid {
     max-width: 1200px;
